@@ -65,13 +65,22 @@
             font-size:15px;
             margin-left:300px;
         }
+        .popup{
+            display:none;
+            background-color:green;
+            color:white;
+            padding:15px;
+            text-align:center;
+        }
+        .popup:target{
+            display:block;
+        }
     </style>
 </head>
 <body>
     <div>
         <h1 style="color:black">Camu</h1>
-    </div>
-         
+    </div>  
     <div class="login-box">
         <h4 style="color:black">Mohan Babu University</h4>
         <h2>Username</h2>
@@ -79,8 +88,12 @@
         <h2>Password</h2>
         <input type="password" class="input-box" placeholder="Enter Password">
         <a href="forget.html">Forget Password?</a>
+        <a href="#success" style="margin-left:0;">
         <button>Login</button>
+        </a>
+        </div>
+         <div class="popup" id="success">
+        Login Successful!
     </div>
 </body>
-
 </html>
